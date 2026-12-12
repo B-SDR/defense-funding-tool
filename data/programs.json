@@ -1,0 +1,425 @@
+[
+  {
+    "id": "cef-military-mobility",
+    "name": "CEF Transport — Military Mobility envelope",
+    "level": "eu",
+    "type": "Dual-use transport infrastructure grant (indirect access)",
+    "source": "European Commission (DG MOVE) — Connecting Europe Facility",
+    "url": "https://cinea.ec.europa.eu/programme/connecting-europe-facility-cef_en",
+    "summary": "Dedicated CEF Transport envelope for dual-use infrastructure on the TEN-T network usable for military logistics: rail and road upgrades, bridges, staging areas, multimodal hubs, ports and airports. Direct beneficiaries are mainly Member States and infrastructure managers; companies participate as consortium partners or contractors.",
+    "indirect": true,
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["infrastructure", "procurement", "production"],
+      "needs": ["grant"]
+    },
+    "funding": "Around EUR 1.7 billion envelope for 2021-2027; grants typically co-finance 50-85% of eligible infrastructure costs"
+  },
+  {
+    "id": "edf",
+    "name": "European Defence Fund (EDF)",
+    "level": "eu",
+    "type": "Collaborative defence R&D grant",
+    "source": "European Commission (DG DEFIS)",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/european-defence-fund-edf_en",
+    "summary": "Funding for collaborative defence research and development projects. 2021-2027 budget of around EUR 7.9 billion.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["r&d", "innovation"],
+      "ownership": "eu_controlled",
+      "minPartners": 3,
+      "minCountries": 3,
+      "trlMin": 3,
+      "trlMax": 8,
+      "needs": ["grant"]
+    },
+    "funding": "Grant covering up to 100% of R&D costs (reduced rates for experimental development)"
+  },
+  {
+    "id": "edip",
+    "name": "European Defence Industry Programme (EDIP)",
+    "level": "eu",
+    "type": "Industrial support grant",
+    "source": "European Commission / European Parliament",
+    "url": "https://www.europarl.europa.eu/topics/en/article/20250228STO27607/edip-boosting-the-eu-defence-industry",
+    "summary": "2025-2027 programme supporting the European defence industrial and technological base, including joint procurement and production capacity build-up.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["defense"],
+      "projectTypes": ["production", "procurement", "innovation"],
+      "ownership": "eu_controlled",
+      "needs": ["grant"]
+    },
+    "funding": "Grants for production and joint procurement, EUR 1.5 billion envelope"
+  },
+  {
+    "id": "safe",
+    "name": "SAFE — Security Action for Europe",
+    "level": "eu",
+    "type": "Low-interest EU-backed loans via Member States (indirect access)",
+    "source": "Council of the EU / European Commission",
+    "url": "https://www.consilium.europa.eu/en/policies/defence-security/safe-security-action-for-europe/",
+    "summary": "EUR 150 billion in low-interest loans backed by the EU budget for defence investment (joint procurement, production capacity, critical infrastructure). Companies benefit indirectly through their Member State's national SAFE programme.",
+    "indirect": true,
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["production", "procurement", "innovation"],
+      "needs": ["loan"]
+    },
+    "funding": "Up to EUR 150 billion in loans to Member States, channelled to industry via national programmes"
+  },
+  {
+    "id": "edirpa",
+    "name": "EDIRPA — joint procurement of defence products",
+    "level": "eu",
+    "type": "Joint procurement grant",
+    "source": "European Commission (DG DEFIS)",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/edirpa_en",
+    "summary": "Instrument supporting joint purchases of defence products by at least three Member States (successor: EDIP).",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["midcap", "large"],
+      "sectors": ["defense"],
+      "projectTypes": ["procurement"],
+      "ownership": "eu_controlled",
+      "minCountries": 3,
+      "needs": ["grant"]
+    },
+    "funding": "Up to 20% of the joint procurement contract value"
+  },
+  {
+    "id": "asap",
+    "name": "ASAP — Act in Support of Ammunition Production",
+    "level": "eu",
+    "type": "Production capacity grant",
+    "source": "European Commission (DG DEFIS)",
+    "url": "https://defence-industry-space.ec.europa.eu/eu-defence-industry/asap_en",
+    "summary": "Financial support for increasing ammunition and missile production capacity in the EU.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["sme", "midcap", "large"],
+      "sectors": ["defense"],
+      "projectTypes": ["production"],
+      "ownership": "eu_controlled",
+      "needs": ["grant"]
+    },
+    "funding": "Grants within a EUR 500 million envelope for production ramp-up"
+  },
+  {
+    "id": "step",
+    "name": "STEP — Strategic Technologies for Europe Platform",
+    "level": "eu",
+    "type": "STEP label + financing (loans, guarantees, equity)",
+    "source": "European Commission / InvestEU / EIB Group",
+    "url": "https://single-market-economy.ec.europa.eu/sectors/raw-materials/strategic-technologies-europe-platform-step_en",
+    "summary": "STEP label for critical technology projects (deep tech, quantum, biotech, space) with dual-use potential, opening access to InvestEU, EIB financing and national funds.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["innovation", "scale-up", "r&d"],
+      "needs": ["loan", "equity", "grant"]
+    },
+    "funding": "Facilitated access to EIB/InvestEU loans, guarantees and equity investments"
+  },
+  {
+    "id": "horizon-cluster3",
+    "name": "Horizon Europe — Pillar II, Cluster 3 'Civil Security for Society'",
+    "level": "eu",
+    "type": "R&I grant",
+    "source": "European Commission (DG RTD / DG HOME)",
+    "url": "https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/horizon-europe_en",
+    "summary": "Calls for proposals on infrastructure security, cybersecurity, crisis management and resilience — very open to civil/defence dual-use projects.",
+    "eligibility": {
+      "levels": ["eu", "associated"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["r&d", "innovation"],
+      "trlMin": 3,
+      "trlMax": 8,
+      "needs": ["grant"]
+    },
+    "funding": "Typical grants of EUR 2 to 10 million per collaborative project"
+  },
+  {
+    "id": "eic-accelerator",
+    "name": "EIC Accelerator (Horizon Europe)",
+    "level": "eu",
+    "type": "Grant + equity (blended finance)",
+    "source": "European Innovation Council (EIC) / EIC Fund",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+    "summary": "Funding for high-growth deep tech startups and SMEs, including dual-use defence technologies. The only EU instrument combining a grant with equity investment.",
+    "eligibility": {
+      "levels": ["eu", "associated"],
+      "sizes": ["micro", "sme"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["innovation", "scale-up"],
+      "trlMin": 5,
+      "trlMax": 9,
+      "needs": ["grant", "equity"]
+    },
+    "funding": "Grant up to EUR 2.5 million + equity investment up to EUR 15 million"
+  },
+  {
+    "id": "eic-pathfinder-transition",
+    "name": "EIC Pathfinder & EIC Transition",
+    "level": "eu",
+    "type": "Early-stage R&I grant",
+    "source": "European Innovation Council (EIC)",
+    "url": "https://eic.ec.europa.eu/eic-funding-opportunities_en",
+    "summary": "Pathfinder: early-stage research on emerging technologies (TRL 1-4); Transition: market maturation (TRL 4-6). Relevant for low-TRL dual-use building blocks.",
+    "eligibility": {
+      "levels": ["eu", "associated"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["r&d", "innovation"],
+      "trlMin": 1,
+      "trlMax": 6,
+      "needs": ["grant"]
+    },
+    "funding": "Pathfinder: up to EUR 3-4 million per project; Transition: up to EUR 2.5 million"
+  },
+  {
+    "id": "eudis",
+    "name": "EUDIS — EU Defence Innovation Scheme",
+    "level": "eu",
+    "type": "Calls, cascade funding, matchmaking",
+    "source": "European Defence Agency / DG DEFIS",
+    "url": "https://eda.europa.eu/what-we-do/all-activities/activities-search/eu-defence-innovation-scheme-eudis",
+    "summary": "Support for innovative defence startups and SMEs: challenge calls, cascade funding, access to test centres and matchmaking with armed forces. Synergies with NATO DIANA.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["innovation", "r&d"],
+      "ownership": "eu_controlled",
+      "trlMin": 4,
+      "trlMax": 8,
+      "needs": ["grant", "acceleration", "networking"]
+    },
+    "funding": "Cascade funding of EUR 10,000 to 60,000 + non-dilutive support"
+  },
+  {
+    "id": "nsip",
+    "name": "NSIP — NATO Security Investment Programme (host nation support infrastructure)",
+    "level": "nato",
+    "type": "Common-funded NATO infrastructure (indirect access)",
+    "source": "NATO / NSPA — NATO Security Investment Programme",
+    "url": "https://www.nspa.nato.int/",
+    "summary": "Common-funded NATO programme financing shared infrastructure for collective defence and host nation support: airfields, fuel storage and pipelines, staging areas, rail/road links, accommodation and communications. Financed by Allied common budgets; companies access it through national NATO delegations and NSPA-awarded contracts.",
+    "indirect": true,
+    "eligibility": {
+      "levels": ["nato"],
+      "sizes": ["sme", "midcap", "large"],
+      "sectors": ["defense"],
+      "projectTypes": ["infrastructure", "procurement"],
+      "needs": ["grant", "market_access"]
+    },
+    "funding": "Common-funded by NATO Allies (annual NSIP budget); no direct application by companies — access via national delegation and NSPA contracts"
+  },
+  {
+    "id": "diana",
+    "name": "DIANA — NATO Defence Innovation Accelerator",
+    "level": "nato",
+    "type": "Accelerator + grants",
+    "source": "NATO (NATO DIANA)",
+    "url": "https://www.diana.nato.int/",
+    "summary": "Transatlantic accelerator for dual-use deep tech startups (cyber, AI, space, energy, biotech...). Two non-dilutive funding phases and access to an accelerated testing network.",
+    "eligibility": {
+      "levels": ["nato"],
+      "sizes": ["micro", "sme"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["innovation", "r&d", "scale-up"],
+      "trlMin": 3,
+      "trlMax": 7,
+      "needs": ["grant", "acceleration", "networking"]
+    },
+    "funding": "Challenge phase: EUR 100,000; accelerator phase: EUR 300,000 (non-dilutive)"
+  },
+  {
+    "id": "nif",
+    "name": "NATO Innovation Fund (NIF)",
+    "level": "nato",
+    "type": "Venture capital fund (equity)",
+    "source": "NATO (NATO Innovation Fund)",
+    "url": "https://www.nif.fund/",
+    "summary": "EUR 1 billion venture fund (23 participating countries) taking equity stakes in dual-use deep tech startups from Allied countries, from seed to growth stage.",
+    "eligibility": {
+      "levels": ["nato"],
+      "sizes": ["micro", "sme"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["scale-up"],
+      "needs": ["equity"]
+    },
+    "funding": "Typical tickets of EUR 5 to 15 million in equity, via partner funds"
+  },
+  {
+    "id": "nato-sps",
+    "name": "NATO SPS — Science for Peace and Security",
+    "level": "nato",
+    "type": "Collaborative project grant",
+    "source": "NATO (SPS Programme)",
+    "url": "https://www.nato.int/cps/en/natohq/topics_49198.htm",
+    "summary": "Funding for collaborative research projects between NATO countries on emerging security threats (cyber, space, emerging technologies, resilience).",
+    "eligibility": {
+      "levels": ["nato"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["r&d"],
+      "minPartners": 2,
+      "needs": ["grant", "networking"]
+    },
+    "funding": "Project grants typically of EUR 200,000 to 500,000"
+  },
+  {
+    "id": "nspa",
+    "name": "NSPA — NATO Support and Procurement Agency (procurement channel)",
+    "level": "nato",
+    "type": "Market access / procurement channel (no grant)",
+    "source": "NATO Support and Procurement Agency",
+    "url": "https://www.nspa.nato.int/",
+    "summary": "NATO's procurement agency: does not fund projects, but buys goods and services for NATO and nations. Defence and dual-use companies can access NATO demand through NSPA tenders, framework contracts and industry engagement. Not a funding source — a customer.",
+    "channelOnly": true,
+    "eligibility": {
+      "levels": ["nato"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["procurement", "scale-up"],
+      "needs": ["market_access"]
+    },
+    "funding": "No grant — revenue opportunity via NATO/national contracts awarded by the NSPA"
+  },
+  {
+    "id": "eib-defense",
+    "name": "EIB Group / InvestEU — defence financing",
+    "level": "eu",
+    "type": "Loans, guarantees and quasi-equity",
+    "source": "European Investment Bank / European Investment Fund",
+    "url": "https://www.eib.org/en/sectors/security-and-defence/index",
+    "summary": "Since 2024, the EIB Group finances the European security and defence sector: loans for SMEs/mid-caps, InvestEU guarantees and equity via the EIF.",
+    "eligibility": {
+      "levels": ["eu", "associated"],
+      "sizes": ["micro", "sme", "midcap"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["production", "scale-up"],
+      "needs": ["loan", "equity"]
+    },
+    "funding": "Loans from EUR 1 million to several hundred million; InvestEU guarantees up to EUR 50 million per SME"
+  },
+  {
+    "id": "eurostars",
+    "name": "Eurostars / Eureka — transnational innovation projects",
+    "level": "eu",
+    "type": "Nationally co-funded grant",
+    "source": "Eureka Network / national agencies (e.g. Bpifrance)",
+    "url": "https://eurekanetwork.org/programmes/eurostars/",
+    "summary": "Support programme for innovative SMEs leading transnational R&D projects, co-funded by participating states. Very open to dual-use projects.",
+    "eligibility": {
+      "levels": ["eu", "associated"],
+      "sizes": ["sme", "micro"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["r&d", "innovation"],
+      "minPartners": 2,
+      "trlMin": 4,
+      "trlMax": 8,
+      "needs": ["grant"]
+    },
+    "funding": "National grant typically up to 50% of costs, depending on the country"
+  },
+  {
+    "id": "france-rapid",
+    "name": "RAPID (France) — SME/mid-cap support scheme",
+    "level": "national",
+    "type": "R&D grant",
+    "source": "DGA — French Defence Procurement Agency",
+    "url": "https://www.defense.gouv.fr/dga/",
+    "summary": "Grant for French SMEs and mid-caps on innovative R&D projects with dual-use or defence vocation, with a fast decision process (about 4 months).",
+    "eligibility": {
+      "levels": ["france"],
+      "sizes": ["micro", "sme", "midcap"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["r&d", "innovation"],
+      "trlMin": 3,
+      "trlMax": 7,
+      "needs": ["grant"]
+    },
+    "funding": "Up to 80% of costs for an SME, capped around EUR 3 million per project"
+  },
+  {
+    "id": "france-astrid",
+    "name": "ASTRID / ASTRID Maturation (France)",
+    "level": "national",
+    "type": "Early research grant",
+    "source": "ANR / DGA (France)",
+    "url": "https://anr.fr/",
+    "summary": "Defence early-stage research programme (DGA) on dual-use themes (cyber, AI, materials, photonics, etc.), open to labs and companies.",
+    "eligibility": {
+      "levels": ["france"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["r&d"],
+      "trlMin": 1,
+      "trlMax": 4,
+      "needs": ["grant"]
+    },
+    "funding": "Typical projects of EUR 300,000 to 1 million"
+  },
+  {
+    "id": "france-2030-defense",
+    "name": "France 2030 — defence and dual-technology streams",
+    "level": "national",
+    "type": "Grants, repayable advances, equity",
+    "source": "SGPI / Bpifrance / ministries (France)",
+    "url": "https://www.gouvernement.fr/france-2030",
+    "summary": "EUR 54 billion investment plan including support for defence innovation and dual-use technologies (robotics, AI, materials, space).",
+    "eligibility": {
+      "levels": ["france"],
+      "sizes": ["micro", "sme", "midcap", "large"],
+      "sectors": ["dual-use", "defense"],
+      "projectTypes": ["innovation", "scale-up", "production"],
+      "needs": ["grant", "loan", "equity"]
+    },
+    "funding": "Mix of grants, repayable advances and equity depending on the call"
+  },
+  {
+    "id": "france-defence-innovation-fund",
+    "name": "French Defence Innovation Fund",
+    "level": "national",
+    "type": "Equity / quasi-equity fund",
+    "source": "Bpifrance / French Ministry of the Armed Forces",
+    "url": "https://www.bpifrance.fr/",
+    "summary": "Equity fund dedicated to companies in the defence sector and dual-use technologies, managed with the Ministry of the Armed Forces.",
+    "eligibility": {
+      "levels": ["france"],
+      "sizes": ["sme", "midcap"],
+      "sectors": ["defense", "dual-use"],
+      "projectTypes": ["scale-up", "production"],
+      "needs": ["equity"]
+    },
+    "funding": "Typical equity tickets of EUR 2 to 15 million"
+  },
+  {
+    "id": "erdf-regional",
+    "name": "EU cohesion funds (ERDF / regional programmes)",
+    "level": "eu",
+    "type": "Regional grant",
+    "source": "Regions / national managing authorities",
+    "url": "https://commission.europa.eu/strategy-and-policy/policy/cohesion-policy_en",
+    "summary": "Cohesion funds (ERDF, ESF+) finance innovation, SME competitiveness and digital/green transitions through regional programmes, often usable for dual-use projects.",
+    "eligibility": {
+      "levels": ["eu"],
+      "sizes": ["micro", "sme", "midcap"],
+      "sectors": ["dual-use"],
+      "projectTypes": ["innovation", "scale-up", "r&d"],
+      "needs": ["grant"]
+    },
+    "funding": "Varies by regional operational programme (co-financing rates of 40-85%)"
+  }
+]

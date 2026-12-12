@@ -1,0 +1,10 @@
+{
+  "name": "defense-funding-tool",
+  "version": "0.1.0",
+  "description": "Find EU and NATO funding schemes and procurement channels for defence and dual-use projects",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/engine.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
