@@ -129,6 +129,25 @@ function badge(text, cls) {
   return el("span", { class: `badge ${cls}` }, [text]);
 }
 
+function programDetail(p) {
+  const relatedNames = (p.related || [])
+    .map((id) => state.programs.find((x) => x.id === id))
+    .filter(Boolean)
+    .map((x) => x.name);
+  return el("details", { class: "detail" }, [
+    el("summary", {}, ["Programme presentation"]),
+    el("h4", {}, ["Objective"]),
+    el("p", {}, [p.objective]),
+    el("h4", {}, ["Conditions to get the funding/support"]),
+    el("ul", {}, (p.conditions || []).map((c) => el("li", {}, [c]))),
+    el("h4", {}, ["What is NOT included"]),
+    el("ul", { class: "exclusions" }, (p.exclusions || []).map((c) => el("li", {}, [c]))),
+    relatedNames.length
+      ? el("p", { class: "related" }, ["Equivalent / related programmes: " + relatedNames.join(" · ")])
+      : null,
+  ].filter(Boolean));
+}
+
 function resultCard(r) {
   const p = r.program;
   const badges = [badge(LEVEL_LABELS[p.level], `level-${p.level}`)];
@@ -141,6 +160,7 @@ function resultCard(r) {
     el("p", { class: "type" }, [`${p.type} — ${p.source}`]),
     el("p", {}, [p.summary]),
     el("p", { class: "funding" }, [p.funding]),
+    programDetail(p),
     el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer" }, ["Official page →"]),
   ]);
 }
@@ -171,19 +191,48 @@ function renderResults(container) {
   container.replaceChildren(results, again);
 }
 
+function renderLibrary(container) {
+  const cards = state.programs.map((p) =>
+    el("article", { class: "card" }, [
+      el("header", {}, [el("h3", {}, [p.name]), el("div", { class: "badges" }, [badge(LEVEL_LABELS[p.level], `level-${p.level}`)])]),
+      el("p", { class: "type" }, [`${p.type} — ${p.source}`]),
+      el("p", {}, [p.summary]),
+      el("p", { class: "funding" }, [p.funding]),
+      programDetail(p),
+      el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer" }, ["Official page →"]),
+    ])
+  );
+  container.replaceChildren(
+    el("section", { class: "results" }, [
+      el("h2", {}, [`Programme library — ${state.programs.length} programmes`]),
+      el("p", { class: "muted" }, ["Browse all EU, NATO and national programmes. Use the Finder to see which ones match your profile."]),
+      el("div", { class: "cards" }, cards),
+    ])
+  );
+}
+
 async function init() {
-  const container = document.getElementById("app");
+  const app = document.getElementById("app");
   try {
     const res = await fetch("data/programs.json");
     state.programs = await res.json();
   } catch (err) {
-    container.replaceChildren(el("p", { class: "error" }, [
+    app.replaceChildren(el("p", { class: "error" }, [
       "Could not load data/programs.json. Serve the folder over HTTP, e.g. ",
       el("code", {}, ["python3 -m http.server 8000"]), ", then open http://localhost:8000",
     ]));
     return;
   }
-  renderForm(container);
+  const content = el("div", { id: "view" });
+  const nav = el("nav", { class: "tabs" }, [
+    el("button", { class: "tab active", onclick: () => { setTab(0); renderForm(content); } }, ["Funding finder"]),
+    el("button", { class: "tab", onclick: () => { setTab(1); renderLibrary(content); } }, ["Programme library"]),
+  ]);
+  function setTab(i) {
+    [...nav.children].forEach((b, j) => b.classList.toggle("active", i === j));
+  }
+  app.replaceChildren(nav, content);
+  renderForm(content);
 }
 
 init();

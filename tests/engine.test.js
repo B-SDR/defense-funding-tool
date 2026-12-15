@@ -23,6 +23,17 @@ test("database is valid and complete", () => {
   }
 });
 
+test("every program has a full presentation block", () => {
+  const ids = new Set(programs.map((p) => p.id));
+  for (const p of programs) {
+    assert.ok(typeof p.objective === "string" && p.objective.length > 20, `${p.id} missing objective`);
+    assert.ok(Array.isArray(p.conditions) && p.conditions.length > 0, `${p.id} missing conditions`);
+    assert.ok(Array.isArray(p.exclusions) && p.exclusions.length > 0, `${p.id} missing exclusions`);
+    assert.ok(Array.isArray(p.related) && p.related.length > 0, `${p.id} missing related programs`);
+    for (const r of p.related) assert.ok(ids.has(r), `${p.id} references unknown program ${r}`);
+  }
+});
+
 test("profileLevels maps country flags", () => {
   assert.deepEqual(profileLevels({ eu: true, nato: true, france: true }), ["eu", "nato", "france"]);
   assert.deepEqual(profileLevels({ nato: true, associated: true }), ["nato", "associated"]);
