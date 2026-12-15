@@ -29,9 +29,13 @@ Then open http://localhost:8000 — the app is static (no build step) and also w
 npm test           # node --test tests/
 ```
 
+## Programme library
+
+The app has a second tab, **Programme library**, showing a short presentation of every programme: objective, conditions to get the funding/support, what is NOT included, and links to equivalent EU/NATO programmes. The same presentation is available as an expandable block on each result card in the finder. All of it lives in `data/programs.json` (`objective`, `conditions`, `exclusions`, `related` fields) and is validated by the test suite.
+
 ## Adding or editing a programme
 
-Edit `data/programs.json`. Each entry has structured `eligibility` rules (geography `levels`, `sizes`, `sectors`, `projectTypes`, `ownership`, `minPartners`, `minCountries`, `trlMin`/`trlMax`, `needs`) plus `indirect` / `channelOnly` flags. The engine and tests pick up changes automatically.
+Edit `data/programs.json`. Each entry has structured `eligibility` rules (geography `levels`, `sizes`, `sectors`, `projectTypes`, `ownership`, `minPartners`, `minCountries`, `trlMin`/`trlMax`, `needs`), `indirect` / `channelOnly` flags, and the presentation fields (`objective`, `conditions`, `exclusions`, `related` — related must reference existing programme ids). The engine and tests pick up changes automatically.
 
 ## Disclaimer
 
